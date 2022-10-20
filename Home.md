@@ -1,10 +1,18 @@
 ## 🏠  Team
 
+## 🙂 Crews (Members)
+
+|[이주호](https://github.com/Zzu-h)|[조건우](https://github.com/gunwbro)|[김경](https://github.com/goldmirr)|
+|:------:|:------:|:------:|
+|Android|Backend|AI|
+|<img src="https://avatars.githubusercontent.com/u/72387349?s=400&u=e30a4278a9a8590f0c13b6edffb305c464447c1d&v=4" />|<img src="https://avatars.githubusercontent.com/u/27036798?v=4" />|<img src="https://avatars.githubusercontent.com/u/69791751?v=4" />|
+
 - [Home](https://github.com/Zzu-h/ArtWhale/wiki)
 
 #사람 #배우이름 #소설 #첫소절 와 같이, 여러 텍스트(태그)를 읽고 그에 맞는 이미지를 그려줌
 
 ### 소개합니다!
+
 #### app
 - Use millions of Albums and Music,for free. No credit card required
 
@@ -42,8 +50,6 @@
 ### Architecture
 - 추후 추가 예정
 
-### 백로그
-
 ## 📖 Docs
 - [백로그](https://docs.google.com/spreadsheets/d/1EWCzeyuHd38ZFyMhpaB6wYzsBp5sxYWA3xmMxVv6bCQ/edit?usp=sharing)
 - [기술스택](https://github.com/Zzu-h/ArtWhale/wiki/Skill-Stack)  
@@ -60,10 +66,3 @@
 ## 🧑‍💻 고민했던 내용
 
 - [Trouble Shooting](https://github.com/Zzu-h/ArtWhale/wiki/Trouble-Shooting)
-
-## 🙂 Crews (Members)
-
-|[이주호](https://github.com/Zzu-h)|[조건우](https://github.com/gunwbro)|[김경](https://github.com/jaejae-yoo)|
-|:------:|:------:|:------:|
-|Android|Backend|AI|
-|<img src="https://avatars.githubusercontent.com/u/72387349?s=400&u=e30a4278a9a8590f0c13b6edffb305c464447c1d&v=4" />|<img src="https://avatars.githubusercontent.com/u/27036798?v=4" />|<img src="https://avatars.githubusercontent.com/u/61091307?v=4" />|

@@ -1,0 +1,65 @@
+## koltin naming을 준수
+
+# Coding Convention
+
+## xml
+- id
+    - [약자]_[역할]
+    - ex) tv_xxx
+- layout: 파일명
+    - [무엇인가?]_[역할]
+- string
+    - [어디에?]_[설명]
+        - ex) main_title
+    - 공통적으로 사용될 string
+        - [common]_[설명]
+        - ex) common_error_text
+- style: text 기준
+    - main
+        - tablayout
+            - 14sp, Bold
+        - 카테고리
+            - 타이틀
+                - 32sp, Normal
+            - 라벨
+                - 16sp, Bold
+            - spinner
+                - 12sp, Regular, black
+        - Item  
+            - 타이틀
+                - 14sp, Normal, Black
+            - content
+                - 12sp, Normal, gray
+            - percent
+                - 14sp, Normal, primary
+            - price
+                - 14sp, Nomal, Black
+            - origin price
+                - 12sp, Normal, gray
+    - detail
+        - 타이틀
+            - 32sp, Normal, Black
+        - 설명
+            - 18sp, Normal, Gray
+        - percent
+                - 18sp, Normal, primary
+        - price
+            - 18sp, Nomal, Black
+        - origin price
+            - 14sp, Normal, gray
+        - content
+            - 14sp, Normal, Gray
+        - count
+            - 18sp, Normal, Black
+        - Total
+            - text
+                - 18sp, Normal, gray
+            - price
+                - 32sp, Normal, Black
+- Button
+    - 18sp, Normal, White
+- drawable
+    - [Role]_[name]
+
+- color
+    - color name
